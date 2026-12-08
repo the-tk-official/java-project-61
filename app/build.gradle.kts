@@ -1,5 +1,6 @@
 plugins {
     application
+    id("com.diffplug.spotless") version "8.12.0"
 }
 
 application {
@@ -25,4 +26,14 @@ tasks.test {
 
 tasks.getByName("run", JavaExec::class) {
     standardInput = System.`in`
+}
+
+spotless {
+    java {
+        importOrder()
+        removeUnusedImports()
+        googleJavaFormat().aosp()
+        formatAnnotations()
+        leadingTabsToSpaces(4)
+    }
 }
