@@ -22,7 +22,9 @@ cd java-project-61
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Пример запуска игры «Проверка на чётность» (победа и поражение):
+
+[![asciicast](https://asciinema.org/a/HIcxJ4A6aN3M0K41.svg)](https://asciinema.org/a/HIcxJ4A6aN3M0K41)
 
 ---
 
