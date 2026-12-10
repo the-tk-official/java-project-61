@@ -1,5 +1,6 @@
 package hexlet.code;
 
+import hexlet.code.games.Even;
 import java.util.Scanner;
 
 public class App {
@@ -15,7 +16,7 @@ public class App {
 
             switch (choice) {
                 case "1" -> Cli.greet(scanner);
-                case "2" -> Even.play(scanner);
+                case "2" -> Engine.run(scanner, new Even());
                 default -> {
                     // 0 or any other input will exit the program
                 }
