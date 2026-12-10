@@ -1,29 +1,28 @@
 package hexlet.code;
 
-import java.util.Random;
+import hexlet.code.games.Game;
+import hexlet.code.games.Round;
 import java.util.Scanner;
 
-public class Even {
+public class Engine {
     private static final int ROUNDS_COUNT = 3;
-    private static final int MAX_NUMBER = 20;
-    private static final Random RANDOM = new Random();
 
-    private Even() {}
+    private Engine() {}
 
-    public static void play(Scanner scanner) {
+    public static void run(Scanner scanner, Game game) {
         System.out.println("Welcome to the Brain Games!");
         System.out.print("May I have your name? ");
         String name = scanner.nextLine();
         System.out.println("Hello, " + name + "!");
-        System.out.println("Answer 'yes' if the number is even, otherwise answer 'no'.");
+        System.out.println(game.getDescription());
 
-        for (int round = 0; round < ROUNDS_COUNT; round++) {
-            int number = RANDOM.nextInt(MAX_NUMBER) + 1;
-            System.out.println("Question: " + number);
+        for (int i = 0; i < ROUNDS_COUNT; i++) {
+            Round round = game.generateRound();
+            System.out.println("Question: " + round.question());
             System.out.print("Your answer: ");
             String answer = scanner.nextLine();
 
-            String correctAnswer = isEven(number) ? "yes" : "no";
+            String correctAnswer = round.correctAnswer();
             if (!answer.equals(correctAnswer)) {
                 System.out.println(
                         "'"
@@ -38,9 +37,5 @@ public class Even {
             System.out.println("Correct!");
         }
         System.out.println("Congratulations, " + name + "!");
-    }
-
-    private static boolean isEven(int number) {
-        return number % 2 == 0;
     }
 }
