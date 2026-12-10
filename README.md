@@ -26,6 +26,10 @@ cd java-project-61
 
 [![asciicast](https://asciinema.org/a/HIcxJ4A6aN3M0K41.svg)](https://asciinema.org/a/HIcxJ4A6aN3M0K41)
 
+Пример запуска игры «Калькулятор» (победа и поражение):
+
+[![asciicast](https://asciinema.org/a/0bq6rrul18jqT8jA.svg)](https://asciinema.org/a/0bq6rrul18jqT8jA)
+
 ---
 
 <details>
