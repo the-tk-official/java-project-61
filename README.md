@@ -30,6 +30,10 @@ cd java-project-61
 
 [![asciicast](https://asciinema.org/a/0bq6rrul18jqT8jA.svg)](https://asciinema.org/a/0bq6rrul18jqT8jA)
 
+Пример запуска игры "НОД" (победа и поражение):
+
+[![asciicast](https://asciinema.org/a/h0b0isCRjxQZuiIC.svg)](https://asciinema.org/a/h0b0isCRjxQZuiIC)
+
 ---
 
 <details>
