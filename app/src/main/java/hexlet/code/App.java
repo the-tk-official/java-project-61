@@ -2,6 +2,7 @@ package hexlet.code;
 
 import hexlet.code.games.Calc;
 import hexlet.code.games.Even;
+import hexlet.code.games.Gcd;
 import java.util.Scanner;
 
 public class App {
@@ -11,6 +12,7 @@ public class App {
             System.out.println("1 - Greet");
             System.out.println("2 - Even");
             System.out.println("3 - Calc");
+            System.out.println("4 - GCD");
             System.out.println("0 - Exit");
             System.out.print("Your choice: ");
             String choice = scanner.nextLine();
@@ -20,6 +22,7 @@ public class App {
                 case "1" -> Cli.greet(scanner);
                 case "2" -> Engine.run(scanner, new Even());
                 case "3" -> Engine.run(scanner, new Calc());
+                case "4" -> Engine.run(scanner, new Gcd());
                 default -> {
                     // 0 or any other input will exit the program
                 }
