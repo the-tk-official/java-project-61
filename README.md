@@ -38,6 +38,10 @@ cd java-project-61
 
 [![asciicast](https://asciinema.org/a/NDFA1g1RjQ33Hsp5.svg)](https://asciinema.org/a/NDFA1g1RjQ33Hsp5)
 
+Пример запуска игры "Простое ли число?" (победа и поражение):
+
+[![asciicast](https://asciinema.org/a/9CEbPQBXpYa7xb9w.svg)](https://asciinema.org/a/9CEbPQBXpYa7xb9w)
+
 ---
 
 <details>
