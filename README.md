@@ -34,6 +34,10 @@ cd java-project-61
 
 [![asciicast](https://asciinema.org/a/h0b0isCRjxQZuiIC.svg)](https://asciinema.org/a/h0b0isCRjxQZuiIC)
 
+Пример запуска игры "Арифметическая прогрессия" (победа и поражение):
+
+[![asciicast](https://asciinema.org/a/NDFA1g1RjQ33Hsp5.svg)](https://asciinema.org/a/NDFA1g1RjQ33Hsp5)
+
 ---
 
 <details>
