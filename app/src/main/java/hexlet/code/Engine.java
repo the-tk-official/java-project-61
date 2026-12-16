@@ -1,34 +1,35 @@
 package hexlet.code;
 
-import hexlet.code.games.Game;
-import hexlet.code.games.Round;
 import java.util.Scanner;
 
 public class Engine {
-    private static final int ROUNDS_COUNT = 3;
+    public static final int ROUNDS_COUNT = 3;
+    public static final int PAIR_SIZE = 2;
+    public static final int QUESTION_INDEX = 0;
+    public static final int ANSWER_INDEX = 1;
 
     private Engine() {}
 
-    public static void run(Scanner scanner, Game game) {
+    public static void run(Scanner scanner, String description, String[][] rounds) {
         System.out.println("Welcome to the Brain Games!");
         System.out.print("May I have your name? ");
         String name = scanner.nextLine();
         System.out.println("Hello, " + name + "!");
-        System.out.println(game.getDescription());
+        System.out.println(description);
 
-        for (int i = 0; i < ROUNDS_COUNT; i++) {
-            Round round = game.generateRound();
-            System.out.println("Question: " + round.question());
+        for (String[] round : rounds) {
+            String question = round[QUESTION_INDEX];
+            String correctAnswer = round[ANSWER_INDEX];
+
+            System.out.println("Question: " + question);
             System.out.print("Your answer: ");
             String answer = scanner.nextLine();
 
-            String correctAnswer = round.correctAnswer();
             if (!answer.equals(correctAnswer)) {
                 System.out.println(
                         "'"
                                 + answer
-                                + "' is the wrong answer ;(."
-                                + " The correct answer was '"
+                                + "' is the wrong answer ;(. The correct answer was '"
                                 + correctAnswer
                                 + "'.");
                 System.out.println("Let's try again, " + name + "!");
