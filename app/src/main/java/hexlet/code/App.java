@@ -23,15 +23,17 @@ public class App {
             System.out.println();
 
             switch (choice) {
+                case "0" -> {
+                    // 0 will exit the program
+                }
                 case "1" -> Cli.greet(scanner);
                 case "2" -> Even.play(scanner);
                 case "3" -> Calc.play(scanner);
                 case "4" -> Gcd.play(scanner);
                 case "5" -> Progression.play(scanner);
                 case "6" -> Prime.play(scanner);
-                default -> {
-                    // 0 or any other input will exit the program
-                }
+                default ->
+                        throw new IllegalArgumentException("Unknown user choice: '" + choice + "'");
             }
         }
     }
