@@ -24,11 +24,11 @@ public class App {
 
             switch (choice) {
                 case "1" -> Cli.greet(scanner);
-                case "2" -> Engine.run(scanner, new Even());
-                case "3" -> Engine.run(scanner, new Calc());
-                case "4" -> Engine.run(scanner, new Gcd());
-                case "5" -> Engine.run(scanner, new Progression());
-                case "6" -> Engine.run(scanner, new Prime());
+                case "2" -> Even.play(scanner);
+                case "3" -> Calc.play(scanner);
+                case "4" -> Gcd.play(scanner);
+                case "5" -> Progression.play(scanner);
+                case "6" -> Prime.play(scanner);
                 default -> {
                     // 0 or any other input will exit the program
                 }
