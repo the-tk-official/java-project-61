@@ -1,3 +1,10 @@
+# Gradle
+bin/
+build/
+.gradle/
+
+### IntelliJ IDEA ###
 .idea/
+
+### VS Code ###
 .vscode/
-*.cast
