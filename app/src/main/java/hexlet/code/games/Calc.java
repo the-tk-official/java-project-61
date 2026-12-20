@@ -2,7 +2,6 @@ package hexlet.code.games;
 
 import hexlet.code.Engine;
 import java.util.Random;
-import java.util.Scanner;
 
 public class Calc {
     private static final String DESCRIPTION = "What is the result of the expression?";
@@ -12,7 +11,7 @@ public class Calc {
 
     private Calc() {}
 
-    public static void play(Scanner scanner) {
+    public static void play() {
         String[][] rounds = new String[Engine.ROUNDS_COUNT][Engine.PAIR_SIZE];
 
         for (int i = 0; i < Engine.ROUNDS_COUNT; i++) {
@@ -25,7 +24,7 @@ public class Calc {
             rounds[i][Engine.ANSWER_INDEX] = String.valueOf(correctAnswer);
         }
 
-        Engine.run(scanner, DESCRIPTION, rounds);
+        Engine.run(DESCRIPTION, rounds);
     }
 
     private static int calculate(int firstOperand, char operator, int secondOperand) {
