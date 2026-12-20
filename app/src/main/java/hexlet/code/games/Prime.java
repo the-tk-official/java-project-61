@@ -2,7 +2,6 @@ package hexlet.code.games;
 
 import hexlet.code.Engine;
 import java.util.Random;
-import java.util.Scanner;
 
 public class Prime {
     private static final String DESCRIPTION =
@@ -12,7 +11,7 @@ public class Prime {
 
     private Prime() {}
 
-    public static void play(Scanner scanner) {
+    public static void play() {
         String[][] rounds = new String[Engine.ROUNDS_COUNT][Engine.PAIR_SIZE];
 
         for (int i = 0; i < Engine.ROUNDS_COUNT; i++) {
@@ -23,7 +22,7 @@ public class Prime {
             rounds[i][Engine.ANSWER_INDEX] = correctAnswer;
         }
 
-        Engine.run(scanner, DESCRIPTION, rounds);
+        Engine.run(DESCRIPTION, rounds);
     }
 
     private static boolean isPrime(int number) {

@@ -2,7 +2,6 @@ package hexlet.code.games;
 
 import hexlet.code.Engine;
 import java.util.Random;
-import java.util.Scanner;
 
 public class Progression {
     private static final String DESCRIPTION = "What number is missing in the progression?";
@@ -15,7 +14,7 @@ public class Progression {
 
     private Progression() {}
 
-    public static void play(Scanner scanner) {
+    public static void play() {
         String[][] rounds = new String[Engine.ROUNDS_COUNT][Engine.PAIR_SIZE];
 
         for (int i = 0; i < Engine.ROUNDS_COUNT; i++) {
@@ -32,7 +31,7 @@ public class Progression {
             rounds[i][Engine.ANSWER_INDEX] = correctAnswer;
         }
 
-        Engine.run(scanner, DESCRIPTION, rounds);
+        Engine.run(DESCRIPTION, rounds);
     }
 
     private static String[] generateProgression(int length, int start, int step) {

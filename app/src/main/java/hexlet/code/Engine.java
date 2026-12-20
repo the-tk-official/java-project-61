@@ -10,33 +10,35 @@ public class Engine {
 
     private Engine() {}
 
-    public static void run(Scanner scanner, String description, String[][] rounds) {
-        System.out.println("Welcome to the Brain Games!");
-        System.out.print("May I have your name? ");
-        String name = scanner.nextLine();
-        System.out.println("Hello, " + name + "!");
-        System.out.println(description);
+    public static void run(String description, String[][] rounds) {
+        try (Scanner scanner = new Scanner(System.in)) {
+            System.out.println("Welcome to the Brain Games!");
+            System.out.print("May I have your name? ");
+            String name = scanner.nextLine();
+            System.out.println("Hello, " + name + "!");
+            System.out.println(description);
 
-        for (String[] round : rounds) {
-            String question = round[QUESTION_INDEX];
-            String correctAnswer = round[ANSWER_INDEX];
+            for (String[] round : rounds) {
+                String question = round[QUESTION_INDEX];
+                String correctAnswer = round[ANSWER_INDEX];
 
-            System.out.println("Question: " + question);
-            System.out.print("Your answer: ");
-            String answer = scanner.nextLine();
+                System.out.println("Question: " + question);
+                System.out.print("Your answer: ");
+                String answer = scanner.nextLine();
 
-            if (!answer.equals(correctAnswer)) {
-                System.out.println(
-                        "'"
-                                + answer
-                                + "' is the wrong answer ;(. The correct answer was '"
-                                + correctAnswer
-                                + "'.");
-                System.out.println("Let's try again, " + name + "!");
-                return;
+                if (!answer.equals(correctAnswer)) {
+                    System.out.println(
+                            "'"
+                                    + answer
+                                    + "' is the wrong answer ;(. The correct answer was '"
+                                    + correctAnswer
+                                    + "'.");
+                    System.out.println("Let's try again, " + name + "!");
+                    return;
+                }
+                System.out.println("Correct!");
             }
-            System.out.println("Correct!");
+            System.out.println("Congratulations, " + name + "!");
         }
-        System.out.println("Congratulations, " + name + "!");
     }
 }

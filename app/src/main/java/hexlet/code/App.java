@@ -26,12 +26,12 @@ public class App {
                 case "0" -> {
                     // 0 will exit the program
                 }
-                case "1" -> Cli.greet(scanner);
-                case "2" -> Even.play(scanner);
-                case "3" -> Calc.play(scanner);
-                case "4" -> Gcd.play(scanner);
-                case "5" -> Progression.play(scanner);
-                case "6" -> Prime.play(scanner);
+                case "1" -> Cli.greet();
+                case "2" -> Even.play();
+                case "3" -> Calc.play();
+                case "4" -> Gcd.play();
+                case "5" -> Progression.play();
+                case "6" -> Prime.play();
                 default ->
                         throw new IllegalArgumentException("Unknown user choice: '" + choice + "'");
             }
